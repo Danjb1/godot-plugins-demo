@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dqijomal0a6y5"]
+
+[ext_resource type="Script" uid="uid://dk1k0pothf8oy" path="res://addons/my_editor_plugin/inspector_plugin/enemy_level_editor_gui.gd" id="1_cm1s6"]
+
+[node name="EnemyLevelEditor" type="HBoxContainer" unique_id=1120724285]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 31.0
+grow_horizontal = 2
+script = ExtResource("1_cm1s6")
+
+[node name="LevelSpinBox" type="SpinBox" parent="." unique_id=1765269106]
+unique_name_in_owner = true
+layout_mode = 2
+rounded = true
+
+[node name="AutoCalcButton" type="Button" parent="." unique_id=400302862]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Auto-Calculate"
